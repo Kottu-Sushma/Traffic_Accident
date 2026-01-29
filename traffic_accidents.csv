@@ -1,0 +1,366 @@
+Date	    Time	Location_City	Severity	Cause	Weather	Road_Condition	Number_of_Vehicles	Casualties
+01-01-2022	05:39	MG Road, Vijayawada	Moderate	Distracted Driving	Cloudy	Potholes	1	0
+02-01-2022	20:34	Gollapudi Junction, Vijayawada	Moderate	Distracted Driving	Cloudy	Wet	2	0
+03-01-2022	10:11	Gollapudi Junction, Vijayawada	Fatal	Speeding	Cloudy	Potholes	3	3
+04-01-2022	02:39	Poranki Road, Vijayawada	Minor	Distracted Driving	Clear	Wet	4	2
+05-01-2022	01:43	Kanuru, Vijayawada	Fatal	Signal Violation	Clear	Wet	3	2
+06-01-2022	12:52	Poranki Road, Vijayawada	Moderate	Wrong Overtaking	Rainy	Dry	1	3
+07-01-2022	07:35	Auto Nagar, Vijayawada	Fatal	Speeding	Cloudy	Under Construction	2	2
+08-01-2022	14:05	Patamata, Vijayawada	Minor	Signal Violation	Foggy	Dry	2	0
+09-01-2022	12:22	Patamata, Vijayawada	Minor	Speeding	Clear	Potholes	3	0
+10-01-2022	02:24	Eluru Road, Vijayawada	Moderate	Signal Violation	Cloudy	Wet	1	3
+11-01-2022	09:23	Patamata, Vijayawada	Fatal	Distracted Driving	Clear	Dry	4	4
+12-01-2022	20:27	MG Road, Vijayawada	Fatal	Wrong Overtaking	Rainy	Wet	1	0
+13-01-2022	21:51	Poranki Road, Vijayawada	Fatal	Distracted Driving	Clear	Potholes	4	1
+14-01-2022	07:34	Benz Circle, Vijayawada	Moderate	Drunk Driving	Cloudy	Wet	2	0
+15-01-2022	02:10	Eluru Road, Vijayawada	Severe	Speeding	Clear	Potholes	2	5
+16-01-2022	23:14	Patamata, Vijayawada	Severe	Wrong Overtaking	Foggy	Wet	4	0
+17-01-2022	17:15	Kanuru, Vijayawada	Moderate	Speeding	Rainy	Dry	4	2
+18-01-2022	23:55	Governorpet, Vijayawada	Severe	Drunk Driving	Foggy	Wet	4	3
+19-01-2022	09:36	Kanuru, Vijayawada	Severe	Wrong Overtaking	Clear	Dry	2	0
+20-01-2022	01:02	Poranki Road, Vijayawada	Fatal	Drunk Driving	Foggy	Potholes	4	5
+21-01-2022	22:47	Kanuru, Vijayawada	Moderate	Drunk Driving	Foggy	Wet	3	5
+22-01-2022	21:21	MG Road, Vijayawada	Fatal	Speeding	Clear	Dry	4	1
+23-01-2022	02:39	Governorpet, Vijayawada	Severe	Distracted Driving	Rainy	Under Construction	4	1
+24-01-2022	19:06	Eluru Road, Vijayawada	Minor	Drunk Driving	Clear	Wet	2	4
+25-01-2022	04:41	Auto Nagar, Vijayawada	Severe	Drunk Driving	Cloudy	Dry	1	3
+26-01-2022	17:36	Governorpet, Vijayawada	Fatal	Signal Violation	Cloudy	Potholes	3	2
+27-01-2022	13:01	Benz Circle, Vijayawada	Moderate	Distracted Driving	Foggy	Under Construction	4	4
+28-01-2022	03:09	Auto Nagar, Vijayawada	Minor	Drunk Driving	Foggy	Under Construction	3	3
+29-01-2022	08:57	Governorpet, Vijayawada	Minor	Distracted Driving	Rainy	Potholes	2	5
+30-01-2022	13:22	Eluru Road, Vijayawada	Moderate	Speeding	Clear	Under Construction	1	1
+31-01-2022	14:35	Benz Circle, Vijayawada	Moderate	Distracted Driving	Foggy	Potholes	1	5
+01-02-2022	07:58	Governorpet, Vijayawada	Severe	Drunk Driving	Foggy	Under Construction	3	1
+02-02-2022	16:20	MG Road, Vijayawada	Severe	Distracted Driving	Cloudy	Wet	1	1
+03-02-2022	21:20	MG Road, Vijayawada	Moderate	Speeding	Foggy	Potholes	2	1
+04-02-2022	00:01	Eluru Road, Vijayawada	Severe	Distracted Driving	Cloudy	Under Construction	2	4
+05-02-2022	11:38	Auto Nagar, Vijayawada	Severe	Signal Violation	Rainy	Dry	2	3
+06-02-2022	08:21	Benz Circle, Vijayawada	Moderate	Speeding	Rainy	Wet	4	5
+07-02-2022	23:44	MG Road, Vijayawada	Fatal	Distracted Driving	Foggy	Dry	3	1
+08-02-2022	19:47	Benz Circle, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Under Construction	3	5
+09-02-2022	08:28	Benz Circle, Vijayawada	Minor	Speeding	Rainy	Wet	3	5
+10-02-2022	15:07	Governorpet, Vijayawada	Minor	Distracted Driving	Clear	Dry	1	4
+11-02-2022	07:58	Benz Circle, Vijayawada	Severe	Speeding	Cloudy	Wet	2	2
+12-02-2022	04:00	Governorpet, Vijayawada	Minor	Signal Violation	Foggy	Dry	4	1
+13-02-2022	14:04	MG Road, Vijayawada	Severe	Drunk Driving	Rainy	Dry	3	1
+14-02-2022	15:57	Gollapudi Junction, Vijayawada	Fatal	Distracted Driving	Foggy	Under Construction	2	5
+15-02-2022	07:04	Governorpet, Vijayawada	Fatal	Speeding	Cloudy	Wet	3	4
+16-02-2022	14:33	Gollapudi Junction, Vijayawada	Minor	Drunk Driving	Cloudy	Wet	3	0
+17-02-2022	04:48	Ramavarappadu Ring Road, Vijayawada	Severe	Distracted Driving	Clear	Wet	2	2
+18-02-2022	03:16	Benz Circle, Vijayawada	Minor	Distracted Driving	Clear	Dry	3	5
+19-02-2022	18:51	Ramavarappadu Ring Road, Vijayawada	Minor	Signal Violation	Rainy	Dry	4	1
+20-02-2022	08:21	Eluru Road, Vijayawada	Minor	Distracted Driving	Clear	Potholes	2	0
+21-02-2022	10:53	Auto Nagar, Vijayawada	Fatal	Speeding	Cloudy	Wet	1	4
+22-02-2022	14:18	Ramavarappadu Ring Road, Vijayawada	Fatal	Distracted Driving	Cloudy	Wet	3	4
+23-02-2022	22:22	Eluru Road, Vijayawada	Minor	Drunk Driving	Cloudy	Under Construction	4	2
+24-02-2022	18:00	Poranki Road, Vijayawada	Minor	Wrong Overtaking	Cloudy	Dry	4	4
+25-02-2022	19:13	Patamata, Vijayawada	Minor	Drunk Driving	Foggy	Wet	4	4
+26-02-2022	17:42	Governorpet, Vijayawada	Fatal	Drunk Driving	Clear	Dry	2	2
+27-02-2022	13:41	MG Road, Vijayawada	Fatal	Signal Violation	Cloudy	Potholes	4	2
+28-02-2022	22:09	MG Road, Vijayawada	Moderate	Distracted Driving	Rainy	Potholes	1	2
+01-03-2022	18:51	Governorpet, Vijayawada	Fatal	Drunk Driving	Foggy	Wet	4	3
+02-03-2022	16:36	Eluru Road, Vijayawada	Severe	Wrong Overtaking	Clear	Dry	3	2
+03-03-2022	18:27	Auto Nagar, Vijayawada	Fatal	Drunk Driving	Rainy	Wet	2	3
+04-03-2022	16:56	Patamata, Vijayawada	Severe	Distracted Driving	Clear	Under Construction	1	1
+05-03-2022	15:39	Ramavarappadu Ring Road, Vijayawada	Minor	Distracted Driving	Clear	Potholes	1	0
+06-03-2022	13:05	Governorpet, Vijayawada	Minor	Distracted Driving	Rainy	Wet	2	2
+07-03-2022	01:28	Gollapudi Junction, Vijayawada	Severe	Distracted Driving	Rainy	Potholes	1	5
+08-03-2022	10:30	Eluru Road, Vijayawada	Minor	Wrong Overtaking	Cloudy	Potholes	3	2
+09-03-2022	09:56	Gollapudi Junction, Vijayawada	Moderate	Distracted Driving	Cloudy	Dry	3	1
+10-03-2022	21:30	Patamata, Vijayawada	Moderate	Signal Violation	Foggy	Under Construction	2	3
+11-03-2022	12:40	Governorpet, Vijayawada	Fatal	Speeding	Cloudy	Potholes	1	2
+12-03-2022	14:01	Benz Circle, Vijayawada	Minor	Speeding	Cloudy	Potholes	3	4
+13-03-2022	03:45	Kanuru, Vijayawada	Fatal	Wrong Overtaking	Rainy	Potholes	1	0
+14-03-2022	11:47	Ramavarappadu Ring Road, Vijayawada	Minor	Distracted Driving	Clear	Dry	2	4
+15-03-2022	22:08	Benz Circle, Vijayawada	Moderate	Signal Violation	Rainy	Under Construction	4	3
+16-03-2022	23:34	Gollapudi Junction, Vijayawada	Fatal	Wrong Overtaking	Clear	Wet	3	5
+17-03-2022	16:29	Benz Circle, Vijayawada	Minor	Drunk Driving	Cloudy	Wet	3	1
+18-03-2022	21:03	Gollapudi Junction, Vijayawada	Fatal	Signal Violation	Clear	Potholes	3	3
+19-03-2022	10:15	Benz Circle, Vijayawada	Moderate	Speeding	Cloudy	Potholes	1	1
+20-03-2022	12:08	Poranki Road, Vijayawada	Minor	Speeding	Foggy	Under Construction	4	0
+21-03-2022	00:17	MG Road, Vijayawada	Severe	Signal Violation	Rainy	Dry	3	2
+22-03-2022	04:11	MG Road, Vijayawada	Severe	Wrong Overtaking	Rainy	Potholes	2	0
+23-03-2022	09:17	MG Road, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Under Construction	4	2
+24-03-2022	04:56	Ramavarappadu Ring Road, Vijayawada	Moderate	Drunk Driving	Cloudy	Wet	1	5
+25-03-2022	20:27	Gollapudi Junction, Vijayawada	Minor	Speeding	Foggy	Potholes	3	4
+26-03-2022	08:13	Benz Circle, Vijayawada	Moderate	Drunk Driving	Rainy	Wet	4	0
+27-03-2022	12:49	Patamata, Vijayawada	Severe	Signal Violation	Foggy	Potholes	2	5
+28-03-2022	10:42	Patamata, Vijayawada	Minor	Speeding	Cloudy	Potholes	3	3
+29-03-2022	11:22	Eluru Road, Vijayawada	Moderate	Wrong Overtaking	Cloudy	Wet	4	0
+30-03-2022	17:45	Patamata, Vijayawada	Minor	Wrong Overtaking	Foggy	Dry	4	5
+31-03-2022	08:27	Kanuru, Vijayawada	Moderate	Drunk Driving	Cloudy	Dry	2	1
+01-04-2022	22:45	Gollapudi Junction, Vijayawada	Severe	Drunk Driving	Rainy	Potholes	1	3
+02-04-2022	12:53	Benz Circle, Vijayawada	Moderate	Signal Violation	Rainy	Potholes	4	2
+03-04-2022	14:45	Gollapudi Junction, Vijayawada	Fatal	Speeding	Rainy	Under Construction	4	0
+04-04-2022	15:29	Gollapudi Junction, Vijayawada	Fatal	Distracted Driving	Rainy	Wet	2	3
+05-04-2022	07:33	Auto Nagar, Vijayawada	Severe	Distracted Driving	Foggy	Potholes	1	3
+06-04-2022	08:14	Kanuru, Vijayawada	Severe	Signal Violation	Clear	Potholes	4	3
+07-04-2022	02:04	Governorpet, Vijayawada	Minor	Signal Violation	Foggy	Potholes	3	2
+08-04-2022	09:44	Kanuru, Vijayawada	Severe	Wrong Overtaking	Foggy	Wet	2	2
+09-04-2022	18:40	MG Road, Vijayawada	Minor	Signal Violation	Foggy	Wet	4	2
+10-04-2022	18:19	Ramavarappadu Ring Road, Vijayawada	Moderate	Signal Violation	Cloudy	Wet	2	5
+11-04-2022	16:57	Governorpet, Vijayawada	Moderate	Distracted Driving	Rainy	Potholes	4	2
+12-04-2022	00:31	Governorpet, Vijayawada	Fatal	Distracted Driving	Foggy	Under Construction	3	2
+13-04-2022	06:59	Eluru Road, Vijayawada	Minor	Drunk Driving	Clear	Wet	4	2
+14-04-2022	23:46	Kanuru, Vijayawada	Fatal	Distracted Driving	Clear	Potholes	1	5
+15-04-2022	05:18	Governorpet, Vijayawada	Moderate	Wrong Overtaking	Foggy	Under Construction	2	5
+16-04-2022	14:49	Benz Circle, Vijayawada	Severe	Wrong Overtaking	Cloudy	Dry	1	3
+17-04-2022	23:51	Auto Nagar, Vijayawada	Minor	Signal Violation	Cloudy	Dry	1	3
+18-04-2022	16:36	Kanuru, Vijayawada	Fatal	Speeding	Clear	Under Construction	1	4
+19-04-2022	03:21	Poranki Road, Vijayawada	Moderate	Speeding	Rainy	Potholes	1	2
+20-04-2022	06:36	Patamata, Vijayawada	Fatal	Distracted Driving	Rainy	Potholes	2	5
+21-04-2022	19:39	MG Road, Vijayawada	Moderate	Wrong Overtaking	Cloudy	Wet	4	5
+22-04-2022	16:26	Poranki Road, Vijayawada	Fatal	Signal Violation	Clear	Potholes	4	3
+23-04-2022	12:39	Benz Circle, Vijayawada	Moderate	Wrong Overtaking	Cloudy	Under Construction	2	3
+24-04-2022	14:38	Poranki Road, Vijayawada	Minor	Drunk Driving	Foggy	Dry	4	5
+25-04-2022	05:35	Governorpet, Vijayawada	Severe	Drunk Driving	Cloudy	Under Construction	2	4
+26-04-2022	18:38	MG Road, Vijayawada	Moderate	Drunk Driving	Clear	Wet	2	2
+27-04-2022	05:03	Ramavarappadu Ring Road, Vijayawada	Fatal	Drunk Driving	Rainy	Under Construction	3	2
+28-04-2022	01:03	Kanuru, Vijayawada	Fatal	Signal Violation	Clear	Wet	3	2
+29-04-2022	07:17	Auto Nagar, Vijayawada	Fatal	Wrong Overtaking	Foggy	Dry	1	4
+30-04-2022	23:28	Kanuru, Vijayawada	Moderate	Drunk Driving	Clear	Wet	1	2
+01-05-2022	04:23	Poranki Road, Vijayawada	Fatal	Wrong Overtaking	Foggy	Wet	2	2
+02-05-2022	18:42	Gollapudi Junction, Vijayawada	Severe	Drunk Driving	Cloudy	Wet	3	2
+03-05-2022	17:41	Patamata, Vijayawada	Fatal	Distracted Driving	Foggy	Under Construction	3	2
+04-05-2022	12:14	Ramavarappadu Ring Road, Vijayawada	Moderate	Drunk Driving	Foggy	Wet	4	4
+05-05-2022	19:21	MG Road, Vijayawada	Severe	Wrong Overtaking	Rainy	Wet	1	1
+06-05-2022	22:09	Auto Nagar, Vijayawada	Minor	Wrong Overtaking	Foggy	Under Construction	3	4
+07-05-2022	16:33	Kanuru, Vijayawada	Minor	Drunk Driving	Rainy	Wet	3	3
+08-05-2022	06:14	Poranki Road, Vijayawada	Minor	Wrong Overtaking	Foggy	Under Construction	1	2
+09-05-2022	10:22	Benz Circle, Vijayawada	Severe	Distracted Driving	Rainy	Under Construction	1	1
+10-05-2022	16:16	Auto Nagar, Vijayawada	Minor	Drunk Driving	Foggy	Dry	4	3
+11-05-2022	13:33	Auto Nagar, Vijayawada	Moderate	Drunk Driving	Cloudy	Under Construction	4	2
+12-05-2022	04:31	Auto Nagar, Vijayawada	Fatal	Signal Violation	Rainy	Under Construction	2	5
+13-05-2022	10:27	Kanuru, Vijayawada	Minor	Distracted Driving	Clear	Dry	2	0
+14-05-2022	23:32	Eluru Road, Vijayawada	Minor	Wrong Overtaking	Rainy	Wet	4	5
+15-05-2022	07:56	Poranki Road, Vijayawada	Severe	Drunk Driving	Rainy	Potholes	1	4
+16-05-2022	15:58	Governorpet, Vijayawada	Severe	Drunk Driving	Rainy	Dry	3	4
+17-05-2022	05:02	Kanuru, Vijayawada	Moderate	Speeding	Cloudy	Wet	3	0
+18-05-2022	16:59	Ramavarappadu Ring Road, Vijayawada	Moderate	Speeding	Foggy	Potholes	2	2
+19-05-2022	18:14	Gollapudi Junction, Vijayawada	Fatal	Speeding	Foggy	Under Construction	2	3
+20-05-2022	14:19	Kanuru, Vijayawada	Fatal	Signal Violation	Rainy	Potholes	3	5
+21-05-2022	09:59	Auto Nagar, Vijayawada	Fatal	Drunk Driving	Cloudy	Wet	1	3
+22-05-2022	06:28	MG Road, Vijayawada	Minor	Drunk Driving	Clear	Potholes	4	5
+23-05-2022	03:26	Poranki Road, Vijayawada	Minor	Wrong Overtaking	Clear	Wet	1	4
+24-05-2022	07:16	Poranki Road, Vijayawada	Moderate	Wrong Overtaking	Rainy	Potholes	4	5
+25-05-2022	06:07	Patamata, Vijayawada	Severe	Distracted Driving	Rainy	Dry	4	1
+26-05-2022	16:53	Governorpet, Vijayawada	Minor	Drunk Driving	Foggy	Potholes	4	4
+27-05-2022	22:57	Eluru Road, Vijayawada	Severe	Distracted Driving	Clear	Dry	3	5
+28-05-2022	23:57	Kanuru, Vijayawada	Fatal	Drunk Driving	Foggy	Under Construction	4	4
+29-05-2022	22:47	Gollapudi Junction, Vijayawada	Fatal	Distracted Driving	Foggy	Potholes	1	5
+30-05-2022	17:51	Governorpet, Vijayawada	Fatal	Signal Violation	Cloudy	Potholes	1	0
+31-05-2022	16:00	Benz Circle, Vijayawada	Fatal	Signal Violation	Cloudy	Wet	4	0
+01-06-2022	14:32	Patamata, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Under Construction	3	3
+02-06-2022	15:33	Gollapudi Junction, Vijayawada	Severe	Wrong Overtaking	Foggy	Under Construction	3	0
+03-06-2022	03:06	MG Road, Vijayawada	Severe	Signal Violation	Cloudy	Under Construction	1	4
+04-06-2022	18:39	Auto Nagar, Vijayawada	Fatal	Drunk Driving	Rainy	Under Construction	1	2
+05-06-2022	12:35	Kanuru, Vijayawada	Moderate	Speeding	Rainy	Under Construction	2	0
+06-06-2022	00:02	Auto Nagar, Vijayawada	Severe	Signal Violation	Rainy	Wet	3	1
+07-06-2022	09:02	Kanuru, Vijayawada	Minor	Signal Violation	Foggy	Wet	3	2
+08-06-2022	09:23	Patamata, Vijayawada	Severe	Drunk Driving	Clear	Dry	4	3
+09-06-2022	23:17	MG Road, Vijayawada	Moderate	Signal Violation	Cloudy	Under Construction	4	2
+10-06-2022	16:07	Gollapudi Junction, Vijayawada	Moderate	Wrong Overtaking	Clear	Under Construction	3	1
+11-06-2022	12:23	Kanuru, Vijayawada	Moderate	Drunk Driving	Rainy	Potholes	1	5
+12-06-2022	17:02	Kanuru, Vijayawada	Minor	Signal Violation	Rainy	Dry	2	1
+13-06-2022	03:47	Patamata, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Potholes	3	3
+14-06-2022	18:02	Gollapudi Junction, Vijayawada	Fatal	Signal Violation	Foggy	Dry	4	3
+15-06-2022	04:31	Poranki Road, Vijayawada	Fatal	Wrong Overtaking	Foggy	Wet	1	4
+16-06-2022	23:45	Patamata, Vijayawada	Severe	Distracted Driving	Cloudy	Potholes	2	4
+17-06-2022	20:18	Auto Nagar, Vijayawada	Fatal	Drunk Driving	Clear	Under Construction	2	1
+18-06-2022	05:06	Governorpet, Vijayawada	Severe	Drunk Driving	Clear	Dry	3	2
+19-06-2022	09:35	Poranki Road, Vijayawada	Moderate	Signal Violation	Foggy	Dry	1	2
+20-06-2022	09:08	Eluru Road, Vijayawada	Fatal	Distracted Driving	Clear	Under Construction	2	0
+21-06-2022	04:58	Benz Circle, Vijayawada	Severe	Wrong Overtaking	Rainy	Under Construction	4	4
+22-06-2022	18:41	Governorpet, Vijayawada	Moderate	Drunk Driving	Cloudy	Under Construction	3	4
+23-06-2022	22:10	Eluru Road, Vijayawada	Moderate	Wrong Overtaking	Cloudy	Under Construction	1	2
+24-06-2022	08:22	Benz Circle, Vijayawada	Severe	Speeding	Cloudy	Potholes	4	3
+25-06-2022	08:34	Ramavarappadu Ring Road, Vijayawada	Moderate	Signal Violation	Foggy	Dry	1	4
+26-06-2022	13:25	Eluru Road, Vijayawada	Minor	Wrong Overtaking	Clear	Dry	1	5
+27-06-2022	22:49	Gollapudi Junction, Vijayawada	Moderate	Distracted Driving	Clear	Dry	3	5
+28-06-2022	06:32	Poranki Road, Vijayawada	Minor	Drunk Driving	Cloudy	Dry	4	0
+29-06-2022	01:14	Ramavarappadu Ring Road, Vijayawada	Severe	Drunk Driving	Clear	Dry	1	2
+30-06-2022	08:08	Auto Nagar, Vijayawada	Minor	Drunk Driving	Cloudy	Under Construction	4	5
+01-07-2022	16:19	Kanuru, Vijayawada	Severe	Distracted Driving	Rainy	Potholes	1	3
+02-07-2022	07:24	Patamata, Vijayawada	Moderate	Speeding	Cloudy	Potholes	1	5
+03-07-2022	20:42	MG Road, Vijayawada	Minor	Signal Violation	Rainy	Under Construction	1	1
+04-07-2022	17:43	Benz Circle, Vijayawada	Moderate	Drunk Driving	Cloudy	Under Construction	4	1
+05-07-2022	21:11	MG Road, Vijayawada	Severe	Distracted Driving	Clear	Dry	1	1
+06-07-2022	09:58	Kanuru, Vijayawada	Minor	Signal Violation	Rainy	Under Construction	1	5
+07-07-2022	20:53	Gollapudi Junction, Vijayawada	Minor	Speeding	Clear	Potholes	1	4
+08-07-2022	01:41	MG Road, Vijayawada	Minor	Signal Violation	Cloudy	Potholes	4	0
+09-07-2022	23:30	Eluru Road, Vijayawada	Fatal	Signal Violation	Cloudy	Under Construction	4	0
+10-07-2022	08:59	Kanuru, Vijayawada	Severe	Signal Violation	Foggy	Potholes	2	4
+11-07-2022	22:05	Poranki Road, Vijayawada	Severe	Signal Violation	Clear	Under Construction	1	4
+12-07-2022	20:40	Auto Nagar, Vijayawada	Severe	Speeding	Clear	Under Construction	1	1
+13-07-2022	11:20	Kanuru, Vijayawada	Minor	Drunk Driving	Rainy	Wet	4	0
+14-07-2022	13:23	Auto Nagar, Vijayawada	Minor	Distracted Driving	Cloudy	Wet	2	4
+15-07-2022	08:10	Benz Circle, Vijayawada	Fatal	Distracted Driving	Foggy	Potholes	1	4
+16-07-2022	18:24	Kanuru, Vijayawada	Fatal	Wrong Overtaking	Rainy	Potholes	3	1
+17-07-2022	10:50	Gollapudi Junction, Vijayawada	Moderate	Wrong Overtaking	Rainy	Under Construction	4	0
+18-07-2022	16:25	MG Road, Vijayawada	Moderate	Drunk Driving	Foggy	Wet	3	5
+19-07-2022	23:48	Governorpet, Vijayawada	Moderate	Distracted Driving	Rainy	Dry	4	2
+20-07-2022	16:42	Kanuru, Vijayawada	Minor	Signal Violation	Foggy	Under Construction	1	4
+21-07-2022	02:08	Eluru Road, Vijayawada	Severe	Speeding	Cloudy	Wet	4	3
+22-07-2022	23:18	Ramavarappadu Ring Road, Vijayawada	Minor	Distracted Driving	Foggy	Dry	3	3
+23-07-2022	16:08	Auto Nagar, Vijayawada	Severe	Wrong Overtaking	Clear	Dry	3	4
+24-07-2022	13:27	Benz Circle, Vijayawada	Fatal	Drunk Driving	Foggy	Dry	1	0
+25-07-2022	00:43	Eluru Road, Vijayawada	Severe	Wrong Overtaking	Rainy	Under Construction	1	2
+26-07-2022	00:26	Benz Circle, Vijayawada	Fatal	Drunk Driving	Cloudy	Potholes	1	1
+27-07-2022	00:48	Patamata, Vijayawada	Minor	Distracted Driving	Cloudy	Potholes	4	1
+28-07-2022	07:15	Patamata, Vijayawada	Moderate	Signal Violation	Clear	Wet	4	0
+29-07-2022	22:19	Benz Circle, Vijayawada	Severe	Distracted Driving	Clear	Wet	3	2
+30-07-2022	09:15	Kanuru, Vijayawada	Minor	Signal Violation	Cloudy	Dry	1	1
+31-07-2022	19:42	Eluru Road, Vijayawada	Fatal	Wrong Overtaking	Foggy	Potholes	4	2
+01-08-2022	03:35	Patamata, Vijayawada	Moderate	Signal Violation	Clear	Potholes	4	2
+02-08-2022	14:01	Gollapudi Junction, Vijayawada	Severe	Drunk Driving	Rainy	Under Construction	3	5
+03-08-2022	14:59	Kanuru, Vijayawada	Moderate	Wrong Overtaking	Clear	Potholes	1	4
+04-08-2022	22:39	Governorpet, Vijayawada	Severe	Wrong Overtaking	Rainy	Wet	3	0
+05-08-2022	16:39	Gollapudi Junction, Vijayawada	Moderate	Signal Violation	Clear	Dry	4	4
+06-08-2022	04:47	Kanuru, Vijayawada	Severe	Distracted Driving	Foggy	Wet	2	5
+07-08-2022	22:02	Auto Nagar, Vijayawada	Minor	Drunk Driving	Cloudy	Dry	1	4
+08-08-2022	21:46	Kanuru, Vijayawada	Minor	Distracted Driving	Rainy	Wet	2	3
+09-08-2022	00:40	Benz Circle, Vijayawada	Minor	Wrong Overtaking	Rainy	Dry	4	1
+10-08-2022	21:18	Benz Circle, Vijayawada	Fatal	Distracted Driving	Rainy	Wet	3	0
+11-08-2022	17:45	Poranki Road, Vijayawada	Severe	Signal Violation	Foggy	Wet	1	3
+12-08-2022	05:54	Kanuru, Vijayawada	Moderate	Signal Violation	Foggy	Dry	1	2
+13-08-2022	07:36	MG Road, Vijayawada	Severe	Drunk Driving	Clear	Potholes	4	4
+14-08-2022	20:34	Benz Circle, Vijayawada	Moderate	Signal Violation	Clear	Potholes	3	5
+15-08-2022	09:29	Poranki Road, Vijayawada	Minor	Speeding	Foggy	Under Construction	1	4
+16-08-2022	02:56	Poranki Road, Vijayawada	Fatal	Speeding	Rainy	Wet	1	2
+17-08-2022	23:06	Benz Circle, Vijayawada	Minor	Speeding	Rainy	Potholes	2	3
+18-08-2022	20:32	Patamata, Vijayawada	Minor	Speeding	Clear	Dry	3	1
+19-08-2022	09:51	Eluru Road, Vijayawada	Severe	Speeding	Foggy	Under Construction	2	4
+20-08-2022	16:29	Kanuru, Vijayawada	Minor	Wrong Overtaking	Clear	Dry	3	3
+21-08-2022	17:50	Eluru Road, Vijayawada	Moderate	Distracted Driving	Foggy	Dry	3	5
+22-08-2022	15:03	MG Road, Vijayawada	Fatal	Drunk Driving	Clear	Under Construction	1	1
+23-08-2022	18:55	Poranki Road, Vijayawada	Severe	Drunk Driving	Foggy	Wet	3	4
+24-08-2022	01:51	Patamata, Vijayawada	Minor	Speeding	Foggy	Wet	4	3
+25-08-2022	07:39	Gollapudi Junction, Vijayawada	Severe	Speeding	Rainy	Potholes	2	2
+26-08-2022	04:03	Governorpet, Vijayawada	Minor	Drunk Driving	Cloudy	Under Construction	2	2
+27-08-2022	17:36	MG Road, Vijayawada	Minor	Distracted Driving	Cloudy	Potholes	4	4
+28-08-2022	23:18	Governorpet, Vijayawada	Moderate	Wrong Overtaking	Foggy	Potholes	3	2
+29-08-2022	06:01	MG Road, Vijayawada	Moderate	Signal Violation	Rainy	Wet	4	3
+30-08-2022	08:49	Gollapudi Junction, Vijayawada	Minor	Signal Violation	Foggy	Under Construction	4	1
+31-08-2022	23:54	Poranki Road, Vijayawada	Fatal	Wrong Overtaking	Rainy	Wet	2	1
+01-09-2022	17:09	MG Road, Vijayawada	Fatal	Distracted Driving	Foggy	Under Construction	1	5
+02-09-2022	09:40	Governorpet, Vijayawada	Moderate	Distracted Driving	Rainy	Under Construction	1	5
+03-09-2022	11:46	Poranki Road, Vijayawada	Minor	Speeding	Rainy	Dry	3	0
+04-09-2022	00:44	MG Road, Vijayawada	Fatal	Speeding	Foggy	Wet	1	2
+05-09-2022	04:23	Governorpet, Vijayawada	Moderate	Distracted Driving	Rainy	Wet	1	2
+06-09-2022	08:01	Governorpet, Vijayawada	Minor	Drunk Driving	Clear	Wet	2	1
+07-09-2022	08:15	Gollapudi Junction, Vijayawada	Severe	Signal Violation	Cloudy	Wet	1	2
+08-09-2022	01:16	Auto Nagar, Vijayawada	Severe	Distracted Driving	Clear	Dry	2	5
+09-09-2022	19:44	Benz Circle, Vijayawada	Moderate	Wrong Overtaking	Foggy	Dry	1	0
+10-09-2022	10:49	Benz Circle, Vijayawada	Severe	Speeding	Cloudy	Under Construction	3	3
+11-09-2022	01:40	Auto Nagar, Vijayawada	Moderate	Signal Violation	Foggy	Dry	4	1
+12-09-2022	18:55	Benz Circle, Vijayawada	Moderate	Signal Violation	Cloudy	Wet	1	0
+13-09-2022	15:26	Auto Nagar, Vijayawada	Severe	Wrong Overtaking	Rainy	Wet	1	4
+14-09-2022	06:39	Gollapudi Junction, Vijayawada	Fatal	Distracted Driving	Foggy	Under Construction	1	4
+15-09-2022	10:36	Benz Circle, Vijayawada	Severe	Wrong Overtaking	Clear	Wet	3	0
+16-09-2022	10:30	Ramavarappadu Ring Road, Vijayawada	Minor	Drunk Driving	Rainy	Dry	2	5
+17-09-2022	23:21	Eluru Road, Vijayawada	Severe	Speeding	Foggy	Wet	4	2
+18-09-2022	16:07	Kanuru, Vijayawada	Severe	Wrong Overtaking	Cloudy	Wet	2	2
+19-09-2022	09:55	Governorpet, Vijayawada	Severe	Drunk Driving	Cloudy	Under Construction	1	2
+20-09-2022	19:38	Ramavarappadu Ring Road, Vijayawada	Moderate	Speeding	Rainy	Dry	2	1
+21-09-2022	07:33	Benz Circle, Vijayawada	Severe	Signal Violation	Clear	Under Construction	3	5
+22-09-2022	16:15	Gollapudi Junction, Vijayawada	Fatal	Signal Violation	Foggy	Dry	3	5
+23-09-2022	05:16	Auto Nagar, Vijayawada	Minor	Speeding	Clear	Under Construction	4	1
+24-09-2022	20:27	Governorpet, Vijayawada	Severe	Drunk Driving	Foggy	Wet	3	2
+25-09-2022	01:57	Ramavarappadu Ring Road, Vijayawada	Fatal	Drunk Driving	Foggy	Dry	3	1
+26-09-2022	03:43	Governorpet, Vijayawada	Fatal	Drunk Driving	Clear	Under Construction	2	0
+27-09-2022	03:16	Ramavarappadu Ring Road, Vijayawada	Minor	Distracted Driving	Foggy	Dry	2	2
+28-09-2022	23:31	Poranki Road, Vijayawada	Severe	Drunk Driving	Cloudy	Under Construction	4	3
+29-09-2022	03:40	Poranki Road, Vijayawada	Fatal	Speeding	Clear	Wet	3	4
+30-09-2022	06:45	Governorpet, Vijayawada	Minor	Signal Violation	Clear	Under Construction	3	2
+01-10-2022	10:20	Governorpet, Vijayawada	Severe	Speeding	Clear	Under Construction	3	4
+02-10-2022	16:41	MG Road, Vijayawada	Fatal	Wrong Overtaking	Clear	Wet	2	5
+03-10-2022	15:07	Gollapudi Junction, Vijayawada	Minor	Distracted Driving	Foggy	Wet	3	1
+04-10-2022	02:20	MG Road, Vijayawada	Moderate	Signal Violation	Rainy	Dry	2	5
+05-10-2022	18:47	Kanuru, Vijayawada	Fatal	Distracted Driving	Cloudy	Potholes	2	3
+06-10-2022	23:06	Auto Nagar, Vijayawada	Minor	Wrong Overtaking	Cloudy	Potholes	2	0
+07-10-2022	15:58	Kanuru, Vijayawada	Severe	Speeding	Clear	Potholes	4	3
+08-10-2022	04:36	Governorpet, Vijayawada	Minor	Drunk Driving	Clear	Under Construction	3	3
+09-10-2022	20:50	MG Road, Vijayawada	Minor	Distracted Driving	Cloudy	Potholes	2	5
+10-10-2022	10:59	Governorpet, Vijayawada	Moderate	Wrong Overtaking	Clear	Under Construction	2	2
+11-10-2022	06:02	Eluru Road, Vijayawada	Fatal	Speeding	Rainy	Potholes	1	1
+12-10-2022	16:30	Gollapudi Junction, Vijayawada	Fatal	Wrong Overtaking	Clear	Under Construction	3	3
+13-10-2022	13:35	Eluru Road, Vijayawada	Fatal	Drunk Driving	Rainy	Wet	4	3
+14-10-2022	14:43	Governorpet, Vijayawada	Minor	Speeding	Rainy	Under Construction	2	5
+15-10-2022	08:07	Auto Nagar, Vijayawada	Severe	Wrong Overtaking	Rainy	Dry	2	0
+16-10-2022	01:14	Patamata, Vijayawada	Severe	Speeding	Clear	Potholes	2	0
+17-10-2022	09:01	Governorpet, Vijayawada	Fatal	Signal Violation	Foggy	Potholes	3	3
+18-10-2022	07:02	Ramavarappadu Ring Road, Vijayawada	Fatal	Wrong Overtaking	Clear	Potholes	1	2
+19-10-2022	03:34	Kanuru, Vijayawada	Moderate	Speeding	Cloudy	Under Construction	4	1
+20-10-2022	16:21	Governorpet, Vijayawada	Fatal	Speeding	Rainy	Under Construction	2	5
+21-10-2022	07:12	Gollapudi Junction, Vijayawada	Moderate	Distracted Driving	Cloudy	Potholes	1	1
+22-10-2022	15:55	Benz Circle, Vijayawada	Severe	Distracted Driving	Foggy	Wet	3	4
+23-10-2022	20:09	Eluru Road, Vijayawada	Moderate	Signal Violation	Foggy	Wet	1	1
+24-10-2022	10:41	Gollapudi Junction, Vijayawada	Moderate	Drunk Driving	Cloudy	Under Construction	2	0
+25-10-2022	10:00	Gollapudi Junction, Vijayawada	Minor	Wrong Overtaking	Rainy	Potholes	2	4
+26-10-2022	17:05	Ramavarappadu Ring Road, Vijayawada	Fatal	Wrong Overtaking	Clear	Under Construction	1	5
+27-10-2022	13:13	Governorpet, Vijayawada	Moderate	Speeding	Foggy	Wet	2	2
+28-10-2022	11:00	Eluru Road, Vijayawada	Fatal	Speeding	Clear	Dry	4	0
+29-10-2022	14:45	Benz Circle, Vijayawada	Fatal	Drunk Driving	Clear	Dry	3	1
+30-10-2022	10:59	Patamata, Vijayawada	Minor	Distracted Driving	Clear	Wet	3	5
+31-10-2022	12:25	Benz Circle, Vijayawada	Fatal	Signal Violation	Foggy	Dry	4	0
+01-11-2022	01:38	MG Road, Vijayawada	Fatal	Wrong Overtaking	Foggy	Under Construction	3	4
+02-11-2022	04:56	Benz Circle, Vijayawada	Fatal	Speeding	Cloudy	Wet	1	3
+03-11-2022	15:19	MG Road, Vijayawada	Severe	Signal Violation	Cloudy	Potholes	2	1
+04-11-2022	11:35	Benz Circle, Vijayawada	Moderate	Speeding	Foggy	Under Construction	1	2
+05-11-2022	00:53	Gollapudi Junction, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Under Construction	4	1
+06-11-2022	23:49	Patamata, Vijayawada	Severe	Distracted Driving	Rainy	Potholes	3	0
+07-11-2022	00:17	Poranki Road, Vijayawada	Moderate	Distracted Driving	Clear	Wet	3	3
+08-11-2022	20:19	Poranki Road, Vijayawada	Moderate	Distracted Driving	Rainy	Dry	2	0
+09-11-2022	05:41	Patamata, Vijayawada	Moderate	Distracted Driving	Rainy	Wet	2	2
+10-11-2022	03:21	Patamata, Vijayawada	Severe	Distracted Driving	Rainy	Wet	3	2
+11-11-2022	16:20	Patamata, Vijayawada	Severe	Distracted Driving	Rainy	Wet	3	5
+12-11-2022	05:01	Ramavarappadu Ring Road, Vijayawada	Moderate	Drunk Driving	Foggy	Dry	1	0
+13-11-2022	08:05	Eluru Road, Vijayawada	Minor	Drunk Driving	Foggy	Under Construction	4	1
+14-11-2022	08:47	Governorpet, Vijayawada	Minor	Signal Violation	Foggy	Potholes	3	5
+15-11-2022	02:14	Gollapudi Junction, Vijayawada	Severe	Drunk Driving	Cloudy	Wet	1	2
+16-11-2022	13:19	Ramavarappadu Ring Road, Vijayawada	Minor	Distracted Driving	Cloudy	Potholes	1	1
+17-11-2022	21:17	Benz Circle, Vijayawada	Minor	Drunk Driving	Foggy	Dry	3	5
+18-11-2022	16:13	Patamata, Vijayawada	Severe	Signal Violation	Clear	Under Construction	3	2
+19-11-2022	06:04	Patamata, Vijayawada	Severe	Wrong Overtaking	Foggy	Dry	2	5
+20-11-2022	19:09	Poranki Road, Vijayawada	Moderate	Drunk Driving	Foggy	Dry	3	0
+21-11-2022	08:12	Eluru Road, Vijayawada	Moderate	Signal Violation	Clear	Dry	1	2
+22-11-2022	22:27	Kanuru, Vijayawada	Severe	Drunk Driving	Clear	Dry	3	0
+23-11-2022	06:46	MG Road, Vijayawada	Moderate	Signal Violation	Cloudy	Dry	4	3
+24-11-2022	06:14	Benz Circle, Vijayawada	Minor	Drunk Driving	Clear	Dry	3	0
+25-11-2022	00:05	Kanuru, Vijayawada	Moderate	Wrong Overtaking	Rainy	Potholes	2	2
+26-11-2022	12:07	Kanuru, Vijayawada	Minor	Speeding	Rainy	Under Construction	4	5
+27-11-2022	01:21	Ramavarappadu Ring Road, Vijayawada	Minor	Speeding	Foggy	Under Construction	3	3
+28-11-2022	17:05	MG Road, Vijayawada	Moderate	Wrong Overtaking	Foggy	Wet	1	3
+29-11-2022	09:53	Auto Nagar, Vijayawada	Moderate	Drunk Driving	Clear	Under Construction	2	2
+30-11-2022	17:14	Ramavarappadu Ring Road, Vijayawada	Fatal	Signal Violation	Clear	Potholes	4	1
+01-12-2022	05:30	Kanuru, Vijayawada	Minor	Distracted Driving	Cloudy	Wet	3	4
+02-12-2022	21:37	Patamata, Vijayawada	Moderate	Speeding	Clear	Wet	4	2
+03-12-2022	13:06	Governorpet, Vijayawada	Minor	Signal Violation	Rainy	Potholes	4	3
+04-12-2022	02:36	Ramavarappadu Ring Road, Vijayawada	Minor	Speeding	Foggy	Wet	1	1
+05-12-2022	10:00	Benz Circle, Vijayawada	Severe	Wrong Overtaking	Rainy	Under Construction	1	3
+06-12-2022	04:42	Eluru Road, Vijayawada	Minor	Wrong Overtaking	Rainy	Under Construction	3	3
+07-12-2022	22:50	Benz Circle, Vijayawada	Fatal	Speeding	Rainy	Wet	1	4
+08-12-2022	13:28	Gollapudi Junction, Vijayawada	Severe	Signal Violation	Clear	Potholes	3	0
+09-12-2022	15:22	Benz Circle, Vijayawada	Fatal	Signal Violation	Cloudy	Potholes	4	5
+10-12-2022	12:42	Poranki Road, Vijayawada	Minor	Signal Violation	Foggy	Potholes	1	2
+11-12-2022	01:11	Kanuru, Vijayawada	Moderate	Signal Violation	Rainy	Under Construction	2	1
+12-12-2022	18:42	MG Road, Vijayawada	Minor	Speeding	Clear	Potholes	1	5
+13-12-2022	19:59	Eluru Road, Vijayawada	Fatal	Wrong Overtaking	Rainy	Under Construction	1	0
+14-12-2022	08:51	Auto Nagar, Vijayawada	Fatal	Drunk Driving	Clear	Potholes	3	2
+15-12-2022	07:32	Kanuru, Vijayawada	Severe	Signal Violation	Clear	Dry	3	5
+16-12-2022	23:17	Governorpet, Vijayawada	Fatal	Wrong Overtaking	Cloudy	Potholes	3	0
+17-12-2022	08:30	MG Road, Vijayawada	Fatal	Speeding	Rainy	Under Construction	2	5
+18-12-2022	18:05	Kanuru, Vijayawada	Moderate	Distracted Driving	Clear	Dry	2	2
+19-12-2022	05:02	Patamata, Vijayawada	Moderate	Wrong Overtaking	Clear	Dry	1	5
+20-12-2022	12:31	Eluru Road, Vijayawada	Severe	Signal Violation	Clear	Potholes	4	4
+21-12-2022	03:10	Auto Nagar, Vijayawada	Fatal	Speeding	Rainy	Under Construction	4	0
+22-12-2022	09:27	MG Road, Vijayawada	Minor	Speeding	Clear	Dry	4	2
+23-12-2022	00:29	Auto Nagar, Vijayawada	Moderate	Distracted Driving	Rainy	Wet	1	4
+24-12-2022	22:16	MG Road, Vijayawada	Severe	Wrong Overtaking	Clear	Dry	3	4
+25-12-2022	12:50	MG Road, Vijayawada	Minor	Distracted Driving	Clear	Dry	3	5
+26-12-2022	05:26	Kanuru, Vijayawada	Moderate	Wrong Overtaking	Cloudy	Wet	1	5
+27-12-2022	13:25	Poranki Road, Vijayawada	Moderate	Speeding	Foggy	Under Construction	1	3
+28-12-2022	08:00	Patamata, Vijayawada	Severe	Speeding	Foggy	Under Construction	2	2
+29-12-2022	03:12	Governorpet, Vijayawada	Severe	Distracted Driving	Foggy	Dry	1	1
+30-12-2022	03:29	Auto Nagar, Vijayawada	Minor	Wrong Overtaking	Rainy	Under Construction	4	4
+31-12-2022	02:58	Ramavarappadu Ring Road, Vijayawada	Severe	Wrong Overtaking	Cloudy	Wet	4	2
